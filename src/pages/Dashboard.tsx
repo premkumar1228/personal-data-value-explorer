@@ -143,20 +143,20 @@ export const Dashboard = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-slate-950 flex items-center justify-center">
+      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex items-center justify-center">
         <Loader2 className="w-12 h-12 text-cyan-500 animate-spin" />
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="mb-8">
-          <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-cyan-400 to-purple-400 text-transparent bg-clip-text">
+          <h1 className="text-4xl font-bold mb-2 text-gradient-brand">
             Your Data Dashboard
           </h1>
-          <p className="text-gray-400 text-lg">
+          <p className="text-gray-500 dark:text-gray-400 text-lg">
             Explore, enable, and control your personal data categories
           </p>
         </div>
@@ -166,9 +166,9 @@ export const Dashboard = () => {
         </div>
 
         <div className="mb-6 flex items-start gap-3 p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/20">
-          <Info className="w-5 h-5 text-cyan-400 flex-shrink-0 mt-0.5" />
-          <div className="text-sm text-gray-300">
-            <p className="font-semibold text-cyan-400 mb-1">How it works:</p>
+          <Info className="w-5 h-5 text-cyan-600 dark:text-cyan-400 flex-shrink-0 mt-0.5" />
+          <div className="text-sm text-slate-600 dark:text-gray-300">
+            <p className="font-semibold text-cyan-700 dark:text-cyan-400 mb-1">How it works:</p>
             <p>
               Toggle data categories ON to enable them. Adjust the volume slider to set how much data you have.
               Give CONSENT to unlock the monetary value. Only data with consent contributes to your total value.

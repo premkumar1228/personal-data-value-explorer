@@ -75,13 +75,13 @@ export const Insights = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white py-8">
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-white py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-12">
-          <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-cyan-400 to-purple-400 text-transparent bg-clip-text">
+          <h1 className="text-4xl font-bold mb-2 text-gradient-brand">
             Data Value Insights
           </h1>
-          <p className="text-gray-400 text-lg">
+          <p className="text-gray-500 dark:text-gray-400 text-lg">
             Learn what your data is worth to companies and why consent matters
           </p>
         </div>
@@ -90,7 +90,7 @@ export const Insights = () => {
           {insights.map((insight, index) => (
             <div
               key={index}
-              className="backdrop-blur-xl bg-white/5 border border-white/20 rounded-3xl p-6 hover:border-white/40 transition-all duration-300 hover:scale-105 floating-orb"
+              className="backdrop-blur-xl bg-white/80 dark:bg-white/5 border border-slate-200 dark:border-white/20 rounded-3xl p-6 hover:border-slate-400 dark:hover:border-white/40 transition-all duration-300 hover:scale-105 floating-orb"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div
@@ -99,12 +99,12 @@ export const Insights = () => {
                 <insight.icon className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-3">{insight.title}</h3>
-              <p className="text-gray-400 leading-relaxed">{insight.description}</p>
+              <p className="text-gray-500 dark:text-gray-400 leading-relaxed">{insight.description}</p>
             </div>
           ))}
         </div>
 
-        <div className="backdrop-blur-xl bg-gradient-to-br from-purple-500/10 to-cyan-500/10 border border-white/20 rounded-3xl p-8 mb-12">
+        <div className="backdrop-blur-xl bg-gradient-to-br from-purple-100/60 to-cyan-100/60 dark:from-purple-500/10 dark:to-cyan-500/10 border border-slate-200 dark:border-white/20 rounded-3xl p-8 mb-12">
           <h2 className="text-3xl font-bold mb-6 text-center">
             What This Data Is Worth To Companies
           </h2>
@@ -112,18 +112,18 @@ export const Insights = () => {
             {educationalTips.map((tip, index) => (
               <div
                 key={index}
-                className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-all"
+                className="bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-2xl p-6 hover:bg-slate-50 dark:hover:bg-white/10 transition-all shadow-sm dark:shadow-none"
               >
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                   <div className="flex-1">
-                    <h3 className="text-xl font-semibold text-white mb-2">{tip.category}</h3>
-                    <p className="text-gray-400">{tip.why}</p>
+                    <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-2">{tip.category}</h3>
+                    <p className="text-gray-500 dark:text-gray-400">{tip.why}</p>
                   </div>
                   <div className="text-right">
-                    <div className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400">
+                    <div className="text-3xl font-bold text-gradient-green">
                       {tip.worth}
                     </div>
-                    <div className="text-sm text-gray-500">per person</div>
+                    <div className="text-sm text-gray-500 dark:text-gray-400">per person</div>
                   </div>
                 </div>
               </div>
@@ -131,59 +131,59 @@ export const Insights = () => {
           </div>
         </div>
 
-        <div className="backdrop-blur-xl bg-gradient-to-br from-cyan-500/10 to-purple-500/10 border border-white/20 rounded-3xl p-8">
+        <div className="backdrop-blur-xl bg-gradient-to-br from-cyan-100/60 to-purple-100/60 dark:from-cyan-500/10 dark:to-purple-500/10 border border-slate-200 dark:border-white/20 rounded-3xl p-8">
           <div className="flex items-start gap-4 mb-6">
             <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-500 flex-shrink-0">
               <Shield className="w-6 h-6 text-white" />
             </div>
             <div>
               <h2 className="text-3xl font-bold mb-2">How Consent Keeps You In Control</h2>
-              <p className="text-gray-400 text-lg">
+              <p className="text-gray-500 dark:text-gray-400 text-lg">
                 Your consent is the key that protects and unlocks the value of your data
               </p>
             </div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-white/5 rounded-2xl p-6 border border-white/10">
-              <h3 className="text-xl font-semibold mb-3 text-green-400">With Your Consent</h3>
-              <ul className="space-y-2 text-gray-400">
+            <div className="bg-white dark:bg-white/5 rounded-2xl p-6 border border-slate-200 dark:border-white/10">
+              <h3 className="text-xl font-semibold mb-3 text-green-600 dark:text-green-400">With Your Consent</h3>
+              <ul className="space-y-2 text-gray-500 dark:text-gray-400">
                 <li className="flex items-start gap-2">
-                  <span className="text-green-400 mt-1">✓</span>
+                  <span className="text-green-600 dark:text-green-400 mt-1">✓</span>
                   <span>You know exactly who has access to your data</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-green-400 mt-1">✓</span>
+                  <span className="text-green-600 dark:text-green-400 mt-1">✓</span>
                   <span>You can revoke access at any time</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-green-400 mt-1">✓</span>
+                  <span className="text-green-600 dark:text-green-400 mt-1">✓</span>
                   <span>You may receive benefits or compensation</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-green-400 mt-1">✓</span>
+                  <span className="text-green-600 dark:text-green-400 mt-1">✓</span>
                   <span>Data usage is transparent and controlled</span>
                 </li>
               </ul>
             </div>
 
-            <div className="bg-white/5 rounded-2xl p-6 border border-white/10">
-              <h3 className="text-xl font-semibold mb-3 text-red-400">Without Your Consent</h3>
-              <ul className="space-y-2 text-gray-400">
+            <div className="bg-white dark:bg-white/5 rounded-2xl p-6 border border-slate-200 dark:border-white/10">
+              <h3 className="text-xl font-semibold mb-3 text-red-600 dark:text-red-400">Without Your Consent</h3>
+              <ul className="space-y-2 text-gray-500 dark:text-gray-400">
                 <li className="flex items-start gap-2">
-                  <span className="text-red-400 mt-1">✗</span>
+                  <span className="text-red-600 dark:text-red-400 mt-1">✗</span>
                   <span>Data may be collected without your knowledge</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-red-400 mt-1">✗</span>
+                  <span className="text-red-600 dark:text-red-400 mt-1">✗</span>
                   <span>No control over who sees your information</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-red-400 mt-1">✗</span>
+                  <span className="text-red-600 dark:text-red-400 mt-1">✗</span>
                   <span>Risk of data breaches and misuse</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-red-400 mt-1">✗</span>
+                  <span className="text-red-600 dark:text-red-400 mt-1">✗</span>
                   <span>You receive no value from your data</span>
                 </li>
               </ul>

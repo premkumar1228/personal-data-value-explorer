@@ -44,7 +44,15 @@
   }
 
   .text-gradient {
-    @apply bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 text-transparent bg-clip-text;
+    @apply bg-gradient-to-r from-cyan-600 via-purple-600 to-pink-600 dark:from-cyan-400 dark:via-purple-400 dark:to-pink-400 text-transparent bg-clip-text;
+  }
+
+  .text-gradient-green {
+    @apply bg-gradient-to-r from-green-600 to-emerald-600 dark:from-green-400 dark:to-emerald-400 text-transparent bg-clip-text;
+  }
+
+  .text-gradient-brand {
+    @apply bg-gradient-to-r from-cyan-600 to-purple-600 dark:from-cyan-400 dark:to-purple-400 text-transparent bg-clip-text;
   }
 }
 
